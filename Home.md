@@ -1,1 +1,1 @@
-[Scripts](https://github.com/hak5darren/USB-Rubber-Ducky.wiki.git)
+[Scripts](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads)
